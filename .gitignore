@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+v2/       # your virtual environment folder
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Mac OS
+.DS_Store
+
+# Logs
+*.log
+
+# Torch / model checkpoints (optional)
+# If your model is very large, you can ignore it and add separately
+# best_model.pth
